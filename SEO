@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SEO Marketing Agency</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<div class="logo">SEO Agency</div>
+
+<nav>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-text">
+<h1>Grow Your Business With SEO & Digital Marketing</h1>
+<p>We help businesses rank higher on search engines and increase traffic.</p>
+<button>Get Started</button>
+</div>
+</section>
+
+<section id="services" class="services">
+<h2>Our Services</h2>
+
+<div class="service-container">
+
+<div class="card">
+<h3>Search Engine Optimization</h3>
+<p>Improve rankings and organic traffic.</p>
+</div>
+
+<div class="card">
+<h3>Social Media Marketing</h3>
+<p>Grow audience on social platforms.</p>
+</div>
+
+<div class="card">
+<h3>PPC Advertising</h3>
+<p>Drive instant traffic with ads.</p>
+</div>
+
+<div class="card">
+<h3>Content Marketing</h3>
+<p>Create engaging SEO optimized content.</p>
+</div>
+
+</div>
+</section>
+
+<section id="about" class="about">
+
+<div class="about-text">
+<h2>Why Choose Us</h2>
+
+<p>
+We provide professional SEO strategies, keyword research,
+technical SEO, and digital marketing campaigns to
